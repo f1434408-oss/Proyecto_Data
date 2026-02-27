@@ -1,5 +1,4 @@
-# 📊 Diplomado en Data Analytics  
-# 📘 Curso: Proyecto de Análisis de Datos  
+# 📊 Diplomado en Proyecto de Análisis de Datos  
 
 ---
 
